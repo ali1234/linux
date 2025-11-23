@@ -236,7 +236,7 @@ Params: 24db_digital_gain       Allow gain to be applied via the PCM512x codec
 
 
 Name:   apds9960
-Info:   Configures the Avago APDS9960 RGB light and gensture sensor.
+Info:   Configures the Avago APDS9960 RGB light and gesture sensor.
 Load:   dtoverlay=apds9960,<param>=<val>
 Params: interrupt               GPIO used for INT (default 4)
 
